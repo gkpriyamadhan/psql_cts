@@ -1,0 +1,17 @@
+# FastAPI and Server
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+
+# Database
+sqlalchemy==2.0.36
+psycopg[binary]==3.2.13
+
+# Environment Variables
+python-dotenv==1.0.1
+
+# Authentication
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.1  # Compatible with passlib 1.7.4 (bcrypt 5.0+ has issues)
+python-jose[cryptography]==3.3.0
+python-multipart==0.0.17
+email-validator==2.2.0
